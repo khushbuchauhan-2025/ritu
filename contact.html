@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact - My Website</title>
+    <style>
+        body { margin: 0; font-family: Arial; text-align: center; }
+        header { background: #222; color: white; padding: 20px; }
+        nav { background: #444; padding: 15px; }
+        nav a { color: white; text-decoration: none; margin: 20px; }
+        main { padding: 50px 20px; background: #f1f1f1; }
+        input, textarea {
+            width: 300px;
+            padding: 12px;
+            margin: 10px;
+        }
+        button {
+            background: #3498db;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+        }
+        footer { background: #222; color: white; padding: 15px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>My Website</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<main>
+    <h1>Contact Us</h1>
+    <p>Get in touch with us!</p>
+
+    <form onsubmit="alert('Thank you for contacting us!'); return false;">
+        <input type="text" placeholder="Your Name" required><br>
+        <input type="email" placeholder="Your Email" required><br>
+        <textarea placeholder="Your Message" rows="5" required></textarea><br>
+        <button type="submit">Submit</button>
+    </form>
+</main>
+
+<footer>
+    <p>Copyright © 2026 My Website</p>
+</footer>
+
+</body>
+</html>
